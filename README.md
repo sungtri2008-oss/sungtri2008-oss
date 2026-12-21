@@ -1,3 +1,17 @@
+## ✨ Featured projects
+
+### 📍 CampusRadar
+
+Free student event tracker for deadlines and training-point references.
+
+https://github.com/sungtri2008-oss/CampusRadar
+
+### 🌿 Canopy
+
+Shade-aware walking routes using solar geometry, building heights and tree-canopy data.
+
+https://github.com/sungtri2008-oss/Canopy
+
 <h2 align="center">GitHub Activity</h2>
 
 <div align="center">
@@ -20,4 +34,12 @@
       <img width="48%" alt="Most used languages by repository — browse repositories" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sungtri2008-oss&amp;theme=github_dark" />
     </picture>
   </a>
-</div>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=sungtri2008-oss&amp;theme=github&amp;utcOffset=7" />
+  <img width="48%" alt="Commits by hour (UTC +7)" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=sungtri2008-oss&amp;theme=github_dark&amp;utcOffset=7" />
+  
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=sungtri2008-oss&amp;theme=github" />
+  <img width="48%" alt="Most committed language" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=sungtri2008-oss&amp;theme=github_dark" />
+</picture></div>
