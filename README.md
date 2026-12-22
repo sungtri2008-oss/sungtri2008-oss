@@ -8,7 +8,7 @@ https://github.com/sungtri2008-oss/CampusRadar
 
 ### 🌿 Canopy
 
-Shade-aware walking routes using solar geometry, building heights and tree-canopy data.
+Shade-aware walking routes using solar geometry, building heights and tree-canopy data. Shade is estimated rather than measured and depends on how complete the local building and tree data are.
 
 https://github.com/sungtri2008-oss/Canopy
 
